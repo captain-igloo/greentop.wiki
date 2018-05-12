@@ -4,7 +4,8 @@ Greentop needs [libcurl](https://curl.haxx.se/) with zlib and ssl support.  Bina
 
 Greentop also needs [jsoncpp](https://github.com/open-source-parsers/jsoncpp), a library for manipulating JSON.  Download [the latest release](https://github.com/open-source-parsers/jsoncpp/archive/1.8.4.zip) and unpack it to C:\projects.  Now open Visual Studio's Developer Command Prompt and type:
 
-```cd C:\projects\jsoncpp-1.8.4
+```
+cd C:\projects\jsoncpp-1.8.4
 cmake -G "Visual Studio 14 2015" -DCMAKE_BUILD_TYPE=Release .
 cmake --build . --config Release
 ```
@@ -12,7 +13,8 @@ If the build succeeded you will have the jsoncpp static library at C:\projects\j
 
 Now clone the greentop repository in C:\projects and build:
 
-```cd C:\projects
+```
+cd C:\projects
 git clone https://github.com/captain-igloo/greentop.git
 cd greentop
 msbuild greentop.sln /t:greentop /p:Configuration=Release /p:Platform="x86"
