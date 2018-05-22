@@ -9,7 +9,7 @@ cd C:\projects\jsoncpp-1.8.4
 cmake -G "Visual Studio 14 2015"
 cmake --build . --config Release
 ```
-If the build succeeded you will have the jsoncpp static library at C:\projects\jsoncpp-1.8.4\src\lib_json\jsoncpp.lib.
+If the build succeeded you will have the jsoncpp static library at C:\projects\jsoncpp-1.8.4\src\lib_json\Release\jsoncpp.lib.
 
 Now clone the greentop repository in C:\projects and build:
 
