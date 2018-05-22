@@ -1,4 +1,4 @@
-These instructions describe how to build greentop using Microsoft Visual Studio VS2015.
+These instructions describe how to build greentop using Microsoft Visual Studio 2015.
 
 Greentop needs [libcurl](https://curl.haxx.se/) with zlib and ssl support.  Binaries for windows are available at https://curl.haxx.se/download.html, at time of writing the most recent version is [7.59.0](https://skanthak.homepage.t-online.de/download/curl-7.59.0.cab).  Download and unpack it to say C:\projects.  You will also need the headers so download the source [curl-7.59.0.zip](https://curl.haxx.se/download/curl-7.59.0.zip) and unpack it to C:\projects as well.  You should now have the libcurl headers in C:\projects\curl-7.59.0\include and binaries in C:\projects\curl-7.59.0\I386, C:\projects\curl-7.59.0\IA64, C:\projects\curl-7.59.0\AMD64.
 
