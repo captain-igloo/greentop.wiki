@@ -6,7 +6,7 @@ Greentop also needs [jsoncpp](https://github.com/open-source-parsers/jsoncpp), a
 
 ```
 cd C:\projects\jsoncpp-1.8.4
-cmake -G "Visual Studio 14 2015" -DCMAKE_BUILD_TYPE=Release .
+cmake -G "Visual Studio 14 2015"
 cmake --build . --config Release
 ```
 If the build succeeded you will have the jsoncpp static library at C:\projects\jsoncpp-1.8.4\src\lib_json\jsoncpp.lib.
